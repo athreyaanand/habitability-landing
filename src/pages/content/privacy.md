@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Last updated:** November 10, 2026
+Last updated December 31, 2026
 
-This Privacy Policy explains how Habitability ("we," "our," or "us") collects, uses, and shares information when you use our mobile application.
+Athreya Anand operates Habitability. This policy explains how we collect, use and share information when you use the app. Email [privacy@habitability.app](mailto:privacy@habitability.app) with questions or [request deletion of your account and data](/support/#delete-account).
 
 ## Information We Collect
 
@@ -11,8 +11,8 @@ When you create an account, we collect:
 
 - Email address
 - Display name and username
-- Profile photo (optional)
-- Your timezone (for reminder scheduling)
+- Profile photo, if you choose one or your sign-in provider supplies one
+- Your time zone for reminder scheduling
 - Account identifier and authentication information, including information returned by Google or Apple if you use their sign-in options
 
 ### Habit Data
@@ -24,18 +24,24 @@ We collect the habits you create and track:
 - Reminder schedules and preferences
 - Privacy settings for each habit
 
-### Social Data
-If you use our social features, we collect:
+Habit details and check-ins can include fitness or wellness information if you choose to track activities like running or sleep. Review the audience for each habit before you share it.
 
-- Friend connections and requests
-- Activity feed data (habit completions shared with friends)
-- Likes and reactions on activities
-- Nudges, including the message you write, sender, recipient, and related habit
+### Social Data
+When you use Friends, we process:
+
+- Search terms you submit to look up people and profile identifiers from friend links or QR codes
+- Friend requests, connections, sharing choices and blocks
+- Shared activity, including check-ins, streaks, milestones and summaries
+- Reactions and comments, including the author and related activity
+- Earlier private nudges, including the message, sender, recipient and related habit
+- Friends agreements, reports, flagged content and moderation decisions
+
+You can use your camera to scan a friend’s QR code or take a profile photo. You can also choose a photo from your library. Manage camera and photo permissions in your device settings. On Android, Google ML Kit reads QR codes on the device. It sends usage and performance metrics to Google to maintain and improve the scanner and detect misuse.
 
 ### Device Information
 We collect device information to provide push notifications and operate the app:
 
-- Push messaging tokens and installation identifiers, linked to your account
+- Push messaging tokens and installation identifiers, which can be linked to your account even before you allow notifications
 - Device platform (iOS or Android)
 - Generic device name and last-active time
 - Technical information processed by our service providers, such as IP address, app and operating-system version, and device model
@@ -48,12 +54,12 @@ We use Firebase Analytics for usage events, Crashlytics for crash diagnostics, a
 - Crash reports, error categories, and stack traces
 - Session duration and frequency
 
-Analytics and crash reports can be associated with your account's unique identifier. Performance data uses a Firebase installation identifier, which can be associated with your account through the app's device registration. This is pseudonymous, account-linked data, not anonymous data. These services also process installation and device information.
+Analytics and crash reports can be associated with your account's unique identifier. Performance data uses a Firebase installation identifier, which can be associated with your account through the app's device registration. These identifiers can link records to your account without using your name. These services also process installation and device information.
 
-Analytics and Performance Monitoring derive general location, such as country and, for Analytics, region or city, from your IP address. Habitability does not request GPS location for these features. Collection is enabled in production releases; the app currently has no analytics opt-out setting.
+Analytics and Performance Monitoring derive general location, such as country and, for Analytics, region or city, from your IP address. Habitability does not request GPS location for these features. Collection is enabled in production releases. The app currently has no analytics opt-out setting.
 
 ### Subscription Data
-If you subscribe to premium features:
+We use RevenueCat to check access to Pro features and manage subscriptions. It processes:
 
 - Account-linked subscriber identifier
 - Subscription status and entitlements
@@ -69,6 +75,7 @@ We use your information to:
 - Provide and maintain the Habitability service
 - Send push notifications and reminders
 - Enable social features with your friends
+- Check shared content for safety, investigate reports and review appeals
 - Process subscription purchases
 - Analyze app usage to improve features
 - Fix bugs and technical issues
@@ -81,12 +88,13 @@ We use these services to operate the app. The linked pages explain their privacy
 
 | Service | Purpose | Data Shared |
 |---------|---------|-------------|
-| **[Supabase](https://supabase.com/privacy)** | Database, authentication, file storage | Account, habit, social, feedback, device-registration, and profile-photo data |
+| **[Supabase](https://supabase.com/privacy)** | Database, authentication, file storage and community safety checks | Account, habit, social, feedback, device-registration and profile-photo data, including friend searches, reports and review records |
 | **[Google Analytics for Firebase, Crashlytics, and Performance Monitoring](https://firebase.google.com/support/privacy)** | Usage analytics and diagnostics | Account-linked and installation identifiers, usage events, crash and performance information, device information, and IP-derived general location |
 | **[Firebase Cloud Messaging](https://firebase.google.com/support/privacy)** | Push notifications | Messaging tokens, installation identifiers, and notification content |
+| **[Google ML Kit](https://developers.google.com/ml-kit/terms)** | QR scanning on Android | Scanner usage and diagnostics, device information and installation identifiers |
 | **[RevenueCat](https://www.revenuecat.com/privacy)** | Subscription management | Account-linked subscriber identifier, purchase information, subscription status, and entitlements |
 | **[Resend](https://resend.com/legal/privacy-policy)** | Authentication email delivery | Recipient email address, email content, and delivery information |
-| **[Google](https://policies.google.com/privacy) and [Apple](https://www.apple.com/legal/privacy/)** | Optional sign-in and app-store purchases | Sign-in information you authorize, such as email and name; purchase information handled by the store |
+| **[Google](https://policies.google.com/privacy) and [Apple](https://www.apple.com/legal/privacy/)** | Optional sign-in and app-store purchases | Sign-in information you authorize, such as email, name and profile photo, and purchase information handled by the store |
 
 Service providers process data to deliver these functions. Some also retain records under their own terms and privacy practices. We also keep encrypted recovery backups in access-restricted storage, including Google Drive.
 
@@ -94,44 +102,55 @@ Service providers process data to deliver these functions. Some also retain reco
 
 **We do not sell your personal information.**
 
-We may share your information:
+We share information with the service providers listed above to run Habitability. We may also disclose information as required by law or to protect our rights. What other users can see depends on your choices and their access.
 
-- **With other app users:** Your username, display name, and profile photo can be visible in user searches and profiles, including before you become friends. Profile photos use public image links that anyone with the link can view.
-- **With friends you connect with:** Habit and activity visibility depends on your sharing settings. Friend requests, likes, and nudges are visible to the people involved. Recipients may retain copies of content you share.
-- **With service providers:** Third-party services listed above that help us operate the app
-- **For legal reasons:** When required by law or to protect our rights
+### Friends and shared activity
 
-## Data Retention
+You can track habits privately. In Habitability 2.0, submitting your first Friends search or choosing **Turn on Friends** accepts the linked terms and community rules. We record your account ID, the version you accepted and the time. People using Friends can then find your username, display name and approved profile photo in search, even before you become friends.
 
-- **Active accounts:** We retain account, habit, and social records to provide the service while your account is active.
-- **Account deletion:** Successful in-app deletion removes your account and associated active app records. Profile-photo removal is also attempted; a storage error may require follow-up. Deletion does not immediately erase every copy in backups, logs, or records held by service providers.
-- **Recovery and provider records:** Encrypted database and photo backups are kept separately for recovery and are not automatically erased by in-app account deletion. Authentication, security, email-delivery, analytics, crash, and purchase records may remain separately. Retention varies by record type and provider; we do not specify a single deletion period for these records.
-- **Copies outside the app:** Signing out is not an account-deletion request. Files you export, copies shared with others, and records held by the app store are outside the in-app deletion process.
+Choose **Private**, **All Friends** or specific friends for each habit. People you share a habit with can see its name, description and earlier check-ins, including those from before you became friends. **All Friends** includes future friends. People who can see a shared activity can also see its comments, even if they aren’t friends with the commenter. The author or activity owner can delete a comment. A report filed before deletion can retain a copy for review.
+
+An established friend who has enabled Friends may still see your name, a screened photo and eligible activity you previously shared, even before you enable Friends in 2.0. This does not enable new sharing or comments. An older connection alone does not make your profile searchable. Removing or blocking a friend ends their access through that connection. Recipients may keep copies of material you share.
+
+### Profile photos and safety checks
+
+Automated checks on Supabase screen profile names, shared habit names and descriptions, comments and profile photos. Text checks focus on English. Photo checks look for sexual content. These checks can make mistakes. Flagged content may be held for human review.
+
+We store new profile photos privately while checking them. Once approved, a copy with metadata removed can be seen by anyone with the image link. For eligible older uploads, we can show established friends a screened copy using a temporary link. Anyone with a copy of that link can use it while it remains valid. Old public links and downloaded copies can persist after removal.
+
+### Reports, blocks and appeals
+
+Use the safety menu on a profile or shared activity to report content or block someone. Reports can include the accounts involved, time, reason, optional details and a snapshot of the content. Authorized reviewers can examine reports and flagged submissions, remove content or suspend access to Friends. We record these decisions and any reversals.
+
+We record who blocked whom and when. Blocking removes the friendship, requests and sharing between the two accounts. Unblocking does not restore the friendship. Find **Blocked Accounts** and **Community Safety** in Settings. Email [privacy@habitability.app](mailto:privacy@habitability.app) for help or to appeal a decision.
+
+<h2 id="data-retention">Data Retention</h2>
+
+We keep account, habit and social records to provide the service while your account is active. Successful deletion removes your account and associated active records, including your profile, habits, check-ins, reminders and social connections. We also try to remove your profile photo. Storage errors may require follow-up.
+
+Some records may remain after deletion. Retention varies by record type and provider. There is no single deletion period for these records.
+
+- **Community safety.** To investigate abuse or handle appeals, we may retain reports, evidence and review decisions. Report details or snapshots can remain even after the link to a deleted account is removed.
+- **Backups and service providers.** Account deletion does not automatically erase encrypted database and photo backups held for recovery. Authentication, security, email delivery, analytics, crash and purchase records may remain separately for security, diagnostics or billing.
+- **Copies outside the app.** Deletion cannot recall exported files, copies saved by others or records kept by your app store.
 
 ## Your Rights and Choices
 
-The app offers these controls:
+Open **Settings** in Habitability 2.0 or **Profile** in 1.x to manage your account.
 
-- **Access your data:** View your habits, completions, and profile in the app
-- **Export habits:** Premium users can export habits and completion history as JSON from Profile > Data Management. This export does not include all account, social, or provider records.
-- **Delete your account:** Use Profile > Account > Delete Account, subject to the retention details above
-- **Control privacy:** Set individual habits as private, visible to all friends, or shared with specific friends
-- **Manage friends:** Remove a friend from your friend list
-- **Manage notifications:** Use Profile > Notifications for reminder, category, and quiet-hours preferences, and your device settings for notification permission. These settings do not disable analytics.
+- View your habits, check-ins and profile in the app. With Pro, you can export habits and check-ins as JSON from **Data Management**. This file excludes some account, social and service provider records.
+- Change who can see each habit or remove friends from your list.
+- Manage reminders, categories and quiet hours under **Notifications**. Device notification settings control permission to show alerts. They do not disable analytics.
 
-You can contact privacy@habitability.app to request access, correction, or deletion of personal information, including information outside the in-app export. These requests do not require a premium subscription. Your rights may vary depending on where you live.
+Email [privacy@habitability.app](mailto:privacy@habitability.app) to request access, correction or deletion of specific information, including records outside the in-app export. You can request these changes without a subscription. Your rights may vary depending on where you live.
 
-## Data Deletion Instructions
+## Delete Your Account and Data
 
-To delete your account:
+**Without the app**, [request account and data deletion by email](/support/#delete-account). We verify ownership before completing the request. Never send a password or verification code.
 
-1. Open Habitability
-2. Go to Profile
-3. Scroll to the Account section
-4. Tap "Delete Account"
-5. Confirm by entering your username
+**In the app**, open **Settings** in 2.0 or **Profile** in 1.x, choose **Account → Delete Account** and confirm your username. The app signs you out after successful deletion. Signing out on its own does not delete your account.
 
-The app signs you out after successful deletion. If deletion fails or you need help with retained records, contact privacy@habitability.app. The backup and provider retention described above still applies. Account deletion does not cancel an app-store subscription; manage that separately through Apple or Google.
+Contact [privacy@habitability.app](mailto:privacy@habitability.app) if deletion fails or you need help with retained records. Deleting your account does not cancel your subscription. Manage it separately through the App Store or Google Play.
 
 ## Children's Privacy
 
@@ -156,10 +175,8 @@ We may update this Privacy Policy from time to time by posting the revised polic
 
 ## Contact Us
 
-If you have questions about this Privacy Policy or our data practices, please contact us at:
-
-**Email:** privacy@habitability.app
+For privacy questions or requests, email [privacy@habitability.app](mailto:privacy@habitability.app).
 
 ---
 
-*This Privacy Policy is effective as of November 10, 2026.*
+*This Privacy Policy is effective as of December 31, 2026.*

@@ -8,8 +8,8 @@ export const features: Feature[] = [
 		icon: FiGrid,
 	},
 	{
-		title: "Friends Keep You Honest",
-		description: "Add friends to hold you accountable. They'll see when you skip a day, celebrate your wins, and nudge you to get back on track.",
+		title: "Share Your Progress",
+		description: "Choose which habits to share with friends. See their check-ins and cheer them on.",
 		icon: FiUsers,
 	},
 	{

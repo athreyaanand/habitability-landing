@@ -7,7 +7,7 @@ export const faqs: FAQ[] = [
 	},
 	{
 		question: "Can my friends see all my habits?",
-		answer: "Nope - you're in full control. Each habit can be set to private (only you), visible to all friends, or shared with specific people. Your data is always yours.",
+		answer: "You choose who can see each habit. Keep it private, choose specific friends or share with all friends. Sharing includes the habit name, description and past check-ins. All Friends includes people you add later.",
 	},
 	{
 		question: "What platforms is Habitability available on?",
@@ -19,10 +19,10 @@ export const faqs: FAQ[] = [
 	},
 	{
 		question: "How do I delete my account?",
-		answer: "Go to Profile > Account > Delete Account and confirm with your username. Successful deletion removes your account and associated active app records; backups and provider records may remain as described in our Privacy Policy. Manage any subscription separately through your app store.",
+		answer: "Open Settings in 2.0 or Profile in 1.x. Choose Account → Delete Account and confirm your username. Without the app, email privacy@habitability.app to request deletion. Our Privacy Policy explains which records may remain. Cancel any subscription separately through your app store.",
 	},
 	{
 		question: "Can I export my data?",
-		answer: "Premium users can export habits and completion history as a JSON file from Profile > Data Management. For requests involving other personal information, contact privacy@habitability.app; a premium subscription is not required.",
+		answer: "With Pro, open Data Management in Settings (Profile in 1.x) to export habits and check-ins as JSON. Anyone can request personal information by emailing privacy@habitability.app.",
 	},
 ];

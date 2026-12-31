@@ -3,7 +3,7 @@ import { socialLinks } from "./socialLinks";
 export const siteConfig = {
 	name: "Habitability",
 	title: "Habitability - Build Habits with Friends",
-	description: "A habit tracker that actually works because your friends are in on it. Track habits together, nudge each other, and see who's keeping up. Free on iOS and Android.",
+	description: "Track habits, see your streaks and celebrate milestones with friends. Choose which habits to share. Free on iOS and Android.",
 	keywords: [
 		// Primary keywords
 		"habit tracker",
