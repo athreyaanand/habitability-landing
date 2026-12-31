@@ -3,7 +3,7 @@ import type { FAQ } from "@/types/app";
 export const faqs: FAQ[] = [
 	{
 		question: "Is Habitability free?",
-		answer: "Yes! The app is completely free to use with full functionality. Premium features like advanced analytics are available with an optional subscription at $4.99/month or $19.99/year, but you don't need them to get value from the app.",
+		answer: "Yes. You can track up to three active habits for free in Habitability 2.0, or two in version 1.x. Both include one reminder per habit. Habitability Pro adds unlimited habits, detailed statistics and up to eight reminders per habit. Your app store shows the monthly and annual prices and any trial you qualify for before you subscribe.",
 	},
 	{
 		question: "Can my friends see all my habits?",

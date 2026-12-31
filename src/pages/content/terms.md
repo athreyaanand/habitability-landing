@@ -23,23 +23,23 @@ You may create only one account per person. We reserve the right to suspend or t
 
 ## 3. Subscriptions and Payments
 
+*Subscription information updated December 30, 2026.*
+
 ### Pricing
-Habitability offers premium features through paid subscriptions:
-- **Monthly:** $4.99 USD per month
-- **Annual:** $19.99 USD per year
+Habitability Pro is an optional monthly or annual subscription. Before you confirm a purchase, the App Store or Google Play shows the price and currency, the billing period and any introductory offer you qualify for.
 
 Prices are subject to change with reasonable notice.
 
 ### Billing
-- Subscriptions are billed through the Apple App Store or Google Play Store
-- Payment is charged to your app store account at confirmation of purchase
-- Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period
-- Your account will be charged for renewal within 24 hours prior to the end of the current period
+The store where you subscribe handles billing. Your subscription renews automatically until you cancel. If you start a free trial, it converts to a paid subscription unless you cancel in time.
 
 ### Cancellation
-- You may cancel your subscription at any time through your app store account settings
-- Cancellation takes effect at the end of the current billing period
-- You will retain access to premium features until the end of your paid period
+You can manage or cancel your subscription at any time through the store where you purchased it.
+
+- **[Apple App Store](https://support.apple.com/en-us/118428)** — On iPhone or iPad, open Settings, tap your name and choose Subscriptions. Cancel at least 24 hours before your trial or current billing period ends to avoid the next charge. Apple may charge for renewal during the final 24 hours of the current period.
+- **[Google Play](https://support.google.com/googleplay/answer/7018481)** — In Google Play, tap your profile picture, then Payments & subscriptions → Subscriptions. Google Play charges at the start of each billing period. Cancel before your trial ends or your next billing period begins to avoid the next charge.
+
+If you cancel during a paid period, you keep access to Pro until that period ends. Deleting your Habitability account or uninstalling the app does not cancel your subscription.
 
 ### Refunds
 Refund requests are handled by the Apple App Store or Google Play Store according to their respective policies. We do not process refunds directly.
