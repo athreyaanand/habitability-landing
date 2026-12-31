@@ -56,6 +56,8 @@ We use Firebase Analytics for usage events, Crashlytics for crash diagnostics, a
 
 Analytics and crash reports can be associated with your account's unique identifier. Performance data uses a Firebase installation identifier, which can be associated with your account through the app's device registration. These identifiers can link records to your account without using your name. These services also process installation and device information.
 
+**What changed in 2.0.** On Android, Habitability 1.0 can send habit names, including the names of exercise routines, Friends search terms and friends’ account identifiers to Firebase Analytics. It may also collect the Android advertising ID for analytics. In 2.0, search events record the search context and query length. The app omits search text, habit names and friends’ identifiers from these analytics events and turns off advertising storage in Firebase Analytics. We still process the information needed to save your habits and find friends.
+
 Analytics and Performance Monitoring derive general location, such as country and, for Analytics, region or city, from your IP address. Habitability does not request GPS location for these features. Collection is enabled in production releases. The app currently has no analytics opt-out setting.
 
 ### Subscription Data
@@ -131,6 +133,7 @@ We keep account, habit and social records to provide the service while your acco
 Some records may remain after deletion. Retention varies by record type and provider. There is no single deletion period for these records.
 
 - **Community safety.** To investigate abuse or handle appeals, we may retain reports, evidence and review decisions. Report details or snapshots can remain even after the link to a deleted account is removed.
+- **Google Analytics.** We set retention to two months for event data and 14 months for user data. New activity restarts the user data period. These settings apply to individual records. Aggregated reports may remain available longer.
 - **Backups and service providers.** Account deletion does not automatically erase encrypted database and photo backups held for recovery. Authentication, security, email delivery, analytics, crash and purchase records may remain separately for security, diagnostics or billing.
 - **Copies outside the app.** Deletion cannot recall exported files, copies saved by others or records kept by your app store.
 
